@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This project has stopped, and this page is an old working document.** (Notice added 26 December 2026.)
+> - The idea is not new. Attacks that match a target class's feature distribution were already published in [TTP (ICCV 2021)](https://arxiv.org/abs/2103.14641) and [an optimal-transport adversarial patch (ICLR 2024)](https://proceedings.iclr.cc/paper_files/paper/2024/hash/89b0e466b46292ce0bfe53618aadd3de-Abstract-Conference.html).
+> - This repository has no result files, so the performance claims below, such as "significantly outperforming traditional universal baselines", are not supported.
+> - For what was tested later and what came out, see the [UMTA note](https://github.com/hanjidani/research-negative-results/tree/main/umta).
+
 # UMTA Project Checkpoint: Complete Context for AI Continuation
 
 # BEGIN CHECKPOINT PROMPT
